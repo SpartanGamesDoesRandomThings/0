@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem with a stable HFE release.
+title: "[Bug]: "
+body:
+  - type: input
+    id: hfe
+    attributes:
+      label: HFE version
+      placeholder: "0.9.2"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: HellForge version and game build
+      description: Include SDK version if known.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include other enabled mods and whether it occurs in ship or mission.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or relevant logs
+      description: Remove private information, credentials and personal paths before sharing.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This occurred in an authorized local/offline HellForge session.
+          required: true

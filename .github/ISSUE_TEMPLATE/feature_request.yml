@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to HFE.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like improved?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior or design
+      description: Examples or screenshots are welcome.
+    validations:
+      required: true
