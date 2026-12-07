@@ -2,16 +2,38 @@ name: Feature request
 description: Suggest an improvement to HFE.
 title: "[Feature]: "
 body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Interface or organization
+        - Equipment or gameplay
+        - Presets or reset
+        - Camera
+        - Appearance or audio
+        - Documentation
+        - Other
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
       label: What would you like improved?
+      description: Explain the problem or use case.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
       label: Proposed behavior or design
-      description: Examples or screenshots are welcome.
+      description: Examples or screenshots are welcome. Do not share private information.
     validations:
       required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This request is for authorized local/offline use.
+          required: true

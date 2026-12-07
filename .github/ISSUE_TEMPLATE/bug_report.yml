@@ -2,6 +2,9 @@ name: Bug report
 description: Report a reproducible problem with a stable HFE release.
 title: "[Bug]: "
 body:
+  - type: markdown
+    attributes:
+      value: "Please check the troubleshooting guide and search existing issues before reporting. Do not include personal information."
   - type: input
     id: hfe
     attributes:
@@ -12,15 +15,28 @@ body:
   - type: input
     id: environment
     attributes:
-      label: HellForge version and game build
-      description: Include SDK version if known.
+      label: HellForge version, SDK and game build
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Installation or startup
+        - Interface or navigation
+        - Equipment or gameplay
+        - Presets or reset
+        - Camera
+        - Appearance or audio
+        - Other
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
       label: Steps to reproduce
-      description: Include other enabled mods and whether it occurs in ship or mission.
+      description: Include the affected tab, item and setting where applicable, and whether it occurs in ship or mission.
     validations:
       required: true
   - type: textarea
@@ -29,6 +45,11 @@ body:
       label: Expected and actual behavior
     validations:
       required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other enabled mods or editors
+      description: List relevant mods and whether the problem persists with only HFE enabled.
   - type: textarea
     id: evidence
     attributes:
