@@ -11,6 +11,8 @@ The public HFE tracker is the central place for player feedback. You need a GitH
 | Questions | [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_question.yml) | [Questions](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues?q=is%3Aissue%20is%3Aopen%20label%3Aquestion) |
 | General feedback | [Share feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_feedback.yml) | [Feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues?q=is%3Aissue%20is%3Aopen%20%22%5BFeedback%5D%22%20in%3Atitle) |
 
+For mod authors: [developer hub](DEVELOPERS.md) · [report mod compatibility or propose an integration improvement](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=mod_compatibility.yml). Developer previews are not stable-release features.
+
 ## Participate
 
 Search existing issues before posting. If you have the same problem or want the same feature, add a thumbs-up reaction and share any useful new context in a comment. [Browse popular open issues](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc).

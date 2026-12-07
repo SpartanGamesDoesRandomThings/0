@@ -10,7 +10,7 @@ Independent in-game customization for local/offline HellForge sessions.
 
 [![Download HFE 0.9.2](https://img.shields.io/badge/DOWNLOAD-HFE_0.9.2-C62828?style=for-the-badge&logo=github)](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/download/v0.9.2/HellForge-Expansion-0.9.2.zip)
 
-[Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2) · [Installation](docs/INSTALLATION.md) · [Features](docs/FEATURES.md) · [Community](docs/COMMUNITY.md) · [Support](SUPPORT.md)
+[Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2) · [Installation](docs/INSTALLATION.md) · [Features](docs/FEATURES.md) · [Developers](docs/DEVELOPERS.md) · [Community](docs/COMMUNITY.md) · [Support](SUPPORT.md)
 
 </div>
 
@@ -60,6 +60,14 @@ HFE provides a dedicated F7 interface for customization in authorized local/offl
 | Reporting a bug | [Bug report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) |
 | Suggesting an improvement | [Feature request](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) |
 
+## For mod developers
+
+Building weapons, stratagems, backports or other HellForge content? HFE is developing automatic discovery and optional author-provided metadata to help compatible content appear in the editor without per-mod integration patches.
+
+**Developer preview — not included in stable 0.9.2.** Read the public integration contract, example metadata and current limitations. Feedback is welcome before the format is finalized.
+
+[Developer hub](docs/DEVELOPERS.md) · [Integration guide](docs/MOD_INTEGRATION.md) · [Metadata schema](developer/hfe-content.schema.json) · [Report a compatibility issue](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=mod_compatibility.yml)
+
 ## Community feedback
 
 Help shape future HFE updates. Report reproducible problems, suggest improvements, ask questions, or share general feedback through our public issue tracker.
@@ -70,7 +78,7 @@ Help shape future HFE updates. Report reproducible problems, suggest improvement
 
 ## About this repository
 
-This is the public distribution and support home for HellForge Expansion. Development and experimental work are maintained separately. Only approved stable releases are distributed here.
+This is the public distribution and support home for HellForge Expansion. Development and experimental work are maintained separately. Only approved stable player packages are distributed here. Public developer documentation, examples and clearly labeled draft compatibility contracts may be published separately.
 
 HFE is an independent community project, inspired by [SHODAN Stat Editor](https://github.com/SHODAN-HORAI/SHODAN-Stat-Editor) and built for [HellForge](https://github.com/SkyeShade/HellForge). Thanks to their developers and the wider community. [Credits and acknowledgments](docs/CREDITS.md).
 

@@ -1,0 +1,51 @@
+name: Mod developer compatibility
+description: Report a content mapping issue or propose an HFE integration improvement.
+title: "[Compatibility]: "
+body:
+  - type: markdown
+    attributes:
+      value: "See docs/DEVELOPERS.md first. The metadata contract is a development preview, not part of stable 0.9.2. This is a public tracker; redact personal information and do not upload private source or raw logs."
+  - type: input
+    id: mod
+    attributes:
+      label: Mod name and registration ID
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: HFE, HellForge and game build versions
+  - type: dropdown
+    id: category
+    attributes:
+      label: Content type
+      options:
+        - Weapon
+        - Stratagem
+        - Armor
+        - Backport
+        - Entity or settings record
+        - Stat conflict or loader order
+        - Metadata or icon
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Expected behavior or requested integration
+      description: Include exact registered identity and field keys when known.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior and reproduction
+      description: Include relevant loader order and redacted diagnostics if useful.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This report concerns authorized local/offline use.
+          required: true
