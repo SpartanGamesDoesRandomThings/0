@@ -6,8 +6,12 @@ Start with the [installation guide](docs/INSTALLATION.md), [troubleshooting](doc
 
 ## Get help
 
+See the [community guide](docs/COMMUNITY.md) for categories, voting and report status.
+
 - [Report a bug](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) for a reproducible HFE problem.
 - [Request a feature](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) for an improvement or new idea.
+- [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_question.yml) about HFE usage.
+- [Share general feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_feedback.yml) about the player experience.
 - [Browse existing reports](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues) before opening a duplicate.
 
 Include HFE, HellForge and game build versions. If relevant, list other enabled mods, the exact affected area, and whether the problem persists with other mods disabled. Review all attachments before sharing.

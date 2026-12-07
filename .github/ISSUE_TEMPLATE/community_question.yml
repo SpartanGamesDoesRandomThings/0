@@ -1,0 +1,30 @@
+name: Community question
+description: Ask about HFE installation, controls or supported features.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Check the README, FAQ and existing issues first. This is a public tracker; do not post personal information."
+  - type: input
+    id: version
+    attributes:
+      label: HFE version (if applicable)
+      placeholder: "0.9.2"
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you already tried?
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This question concerns authorized local/offline HellForge use.
+          required: true

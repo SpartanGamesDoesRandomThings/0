@@ -10,7 +10,7 @@ Independent in-game customization for local/offline HellForge sessions.
 
 [![Download HFE 0.9.2](https://img.shields.io/badge/DOWNLOAD-HFE_0.9.2-C62828?style=for-the-badge&logo=github)](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/download/v0.9.2/HellForge-Expansion-0.9.2.zip)
 
-[Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2) · [Installation](docs/INSTALLATION.md) · [Features](docs/FEATURES.md) · [Support](SUPPORT.md)
+[Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2) · [Installation](docs/INSTALLATION.md) · [Features](docs/FEATURES.md) · [Community](docs/COMMUNITY.md) · [Support](SUPPORT.md)
 
 </div>
 
@@ -59,6 +59,14 @@ HFE provides a dedicated F7 interface for customization in authorized local/offl
 | Common questions | [FAQ](docs/FAQ.md) |
 | Reporting a bug | [Bug report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) |
 | Suggesting an improvement | [Feature request](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) |
+
+## Community feedback
+
+Help shape future HFE updates. Report reproducible problems, suggest improvements, ask questions, or share general feedback through our public issue tracker.
+
+[Report a bug](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) · [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_question.yml) · [Share feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_feedback.yml)
+
+[Browse community submissions](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues) · [Community guide](docs/COMMUNITY.md)
 
 ## About this repository
 

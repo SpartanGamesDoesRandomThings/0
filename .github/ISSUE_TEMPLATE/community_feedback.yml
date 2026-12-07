@@ -1,0 +1,29 @@
+name: Community feedback
+description: Share general feedback about your experience with HFE.
+title: "[Feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: "For reproducible bugs or specific feature requests, please use the dedicated forms. Do not post personal information."
+  - type: input
+    id: version
+    attributes:
+      label: HFE version (if applicable)
+      placeholder: "0.9.2"
+  - type: textarea
+    id: positives
+    attributes:
+      label: What works well?
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What would you like us to know?
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This feedback concerns authorized local/offline HellForge use.
+          required: true
