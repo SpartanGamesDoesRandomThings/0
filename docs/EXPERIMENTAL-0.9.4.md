@@ -1,7 +1,7 @@
 # HellForge Expansion 0.9.4 — Experimental Build
 
 > [!WARNING]
-> Current test build candidate. The development manifest has been bumped to 0.9.4; the rebuilt player ZIP is awaiting validation and attachment to a GitHub prerelease. This is not a stable release. In-game verification is still pending. The stable release remains [0.9.2](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
+> Developer playtesting is complete and the versioned 0.9.4 player ZIP has passed package verification. The GitHub prerelease asset is awaiting publication. This is not a stable release. The stable release remains [0.9.2](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
 
 ## Interface overhaul
 
@@ -38,8 +38,10 @@ Compared with the public 0.9.3 experimental build, this candidate integrates 25 
 
 Compatibility: Windows x64 · HellForge SDK 17 · game build 25480438. For authorized local/offline sessions only.
 
-The build has not yet been verified in game; previous reports of FOV, selectable ammunition and other gameplay issues should not be treated as resolved solely because the UI has changed. Please report reproducible issues and relevant logs with personal information removed.
+The developer has confirmed that playtesting is complete. Automated host tests, Windows compilation, Windows I/O smoke test, asset validation, ZIP integrity and SHA-256 verification passed. Specific prior gameplay issues should not be assumed resolved without explicit confirmation. Please report reproducible issues and relevant logs with personal information removed.
 
 Once the player ZIP is attached to a prerelease, install it through HellForge's Mods > Add mods menu without extracting it. Back up presets and retain the stable 0.9.2 package for rollback.
 
-**Version note:** The current merged development source now identifies version 0.9.4 in its mod manifest. The earlier 0.9.3 archive is not the 0.9.4 package; use the newly built player ZIP once it is published.
+**Verified player package:** `HellForge-Expansion-0.9.4-experimental-518e2cd2e6ab.zip` (7,036,101 bytes). Internal manifest version: 0.9.4.
+
+**SHA-256:** `98b08cf8a0552355b2315270e0c29f3031d675f5817630d995737b28e4350c85`
