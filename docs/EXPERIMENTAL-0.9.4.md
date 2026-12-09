@@ -1,7 +1,7 @@
 # HellForge Expansion 0.9.4 — Experimental Build
 
 > [!WARNING]
-> Current test build candidate. The player ZIP is awaiting attachment to a GitHub prerelease. This is not a stable release. In-game verification is still pending. The stable release remains [0.9.2](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
+> Current test build candidate. The development manifest has been bumped to 0.9.4; the rebuilt player ZIP is awaiting validation and attachment to a GitHub prerelease. This is not a stable release. In-game verification is still pending. The stable release remains [0.9.2](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
 
 ## Interface overhaul
 
@@ -42,4 +42,4 @@ The build has not yet been verified in game; previous reports of FOV, selectable
 
 Once the player ZIP is attached to a prerelease, install it through HellForge's Mods > Add mods menu without extracting it. Back up presets and retain the stable 0.9.2 package for rollback.
 
-**Version note:** 0.9.4 is the intended public test-build label. The supplied archive and its internal manifest still identify 0.9.3; the supplied package has not been rebuilt or relabeled internally.
+**Version note:** The current merged development source now identifies version 0.9.4 in its mod manifest. The earlier 0.9.3 archive is not the 0.9.4 package; use the newly built player ZIP once it is published.
