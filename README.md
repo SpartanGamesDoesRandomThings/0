@@ -26,6 +26,14 @@ Download **HellForge-Expansion-0.9.2.zip** (6.71 MB). Do not download the automa
 
 [Verify your download](docs/VERIFY_DOWNLOAD.md) · [Changelog](CHANGELOG.md) · [All releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases)
 
+## Current experimental test build
+
+**HellForge Expansion 0.9.4 — Experimental Build** (candidate; player ZIP awaiting attachment to a GitHub prerelease).
+
+The new interface features illuminated corner brackets, edge-only selection, recessed controls, sticky section banners, contextual tuner notes and a dimmed live background. In-game verification is pending. The stable download above remains 0.9.2.
+
+[Full 0.9.4 experimental release notes](docs/EXPERIMENTAL-0.9.4.md) · [All published releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases)
+
 ## What is HFE?
 
 HFE provides a dedicated F7 interface for customization in authorized local/offline HellForge sessions.
@@ -78,7 +86,7 @@ Help shape future HFE updates. Report reproducible problems, suggest improvement
 
 ## About this repository
 
-This is the public distribution and support home for HellForge Expansion. Development and experimental work are maintained separately. Only approved stable player packages are distributed here. Public developer documentation, examples and clearly labeled draft compatibility contracts may be published separately.
+This is the public distribution and support home for HellForge Expansion. Development and experimental work are maintained separately. Approved stable player packages and clearly labeled experimental prereleases are distributed here. Public developer documentation, examples and clearly labeled draft compatibility contracts may be published separately.
 
 HFE is an independent community project, inspired by [SHODAN Stat Editor](https://github.com/SHODAN-HORAI/SHODAN-Stat-Editor) and built for [HellForge](https://github.com/SkyeShade/HellForge). Thanks to their developers and the wider community. [Credits and acknowledgments](docs/CREDITS.md).
 
