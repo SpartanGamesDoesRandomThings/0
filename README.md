@@ -28,9 +28,9 @@ Download **HellForge-Expansion-0.9.2.zip** (6.71 MB). Do not download the automa
 
 ## Current experimental test build
 
-**HellForge Expansion 0.9.4 — Experimental Build** (candidate; player ZIP awaiting attachment to a GitHub prerelease).
+**HellForge Expansion 0.9.4 — Experimental Build** (developer testing complete; player ZIP verified and awaiting publication as a GitHub prerelease).
 
-The new interface features illuminated corner brackets, edge-only selection, recessed controls, sticky section banners, contextual tuner notes and a dimmed live background. In-game verification is pending. The stable download above remains 0.9.2.
+The new interface features illuminated corner brackets, edge-only selection, recessed controls, sticky section banners, contextual tuner notes and a dimmed live background. Developer playtesting is complete; automated host, Windows build and package checks passed. The stable download above remains 0.9.2.
 
 [Full 0.9.4 experimental release notes](docs/EXPERIMENTAL-0.9.4.md) · [All published releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases)
 
