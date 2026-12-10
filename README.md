@@ -86,7 +86,9 @@ Help shape future HFE updates. Report reproducible problems, suggest improvement
 
 ## About this repository
 
-This is the public distribution and support home for HellForge Expansion. Development and experimental work are maintained separately. Approved stable player packages and clearly labeled experimental prereleases are distributed here. Public developer documentation, examples and clearly labeled draft compatibility contracts may be published separately.
+This is the official public home for HellForge Expansion, including approved releases, player support, developer documentation and the transition to public development. Reviewed source will be published incrementally. Stable player packages and clearly labeled experimental prereleases remain available here.
+
+Please read the [source and research policy](SOURCE-POLICY.md) before reusing HFE material. Research, personal modifications and suggestions are welcome; third-party licenses and existing grants remain in force. Only maintainers can approve changes to official branches and releases.
 
 HFE is an independent community project, inspired by [SHODAN Stat Editor](https://github.com/SHODAN-HORAI/SHODAN-Stat-Editor) and built for [HellForge](https://github.com/SkyeShade/HellForge). Thanks to their developers and the wider community. [Credits and acknowledgments](docs/CREDITS.md).
 
