@@ -12,4 +12,4 @@
 
 **Can I share presets?** HFE has import/export controls in the Presets menu. Verify compatibility and inspect files before importing.
 
-**Where do I report issues?** [Open an issue](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new/choose). Include versions, expected/actual behavior and steps to reproduce. Review any exported logs for private information before posting.
+**Where do I report issues?** See the [support policy](../SUPPORT.md). Include versions, expected/actual behavior and steps to reproduce. Review any exported logs for private information before posting.

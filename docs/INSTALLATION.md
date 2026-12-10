@@ -7,7 +7,7 @@
 
 ## Install or update
 1. Keep a backup of the last working ZIP and your presets.
-2. Download the player ZIP from [Releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases).
+2. Download the player ZIP from [Releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases).
 3. In HellForge, select **Mods > Add mods**, then select the ZIP. No extraction is required.
 4. Accept Replace for `hfe.field-console` if prompted, enable HellForge Expansion and start a local session.
 5. Press **F7** to open the editor. The native F8 editor is optional.

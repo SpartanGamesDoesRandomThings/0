@@ -12,7 +12,7 @@ HFE is an independent editor for authorized local/offline HellForge sessions. Th
 | [Metadata schema](../developer/hfe-content.schema.json) | Machine-readable draft contract |
 | [Example metadata](../developer/examples/hfe-content.json) | Copyable sample; replace the example identity and values with your own |
 | [Stat compatibility](STAT_COMPATIBILITY.md) | Non-destructive overrides, original values, load-order limitations |
-| [Compatibility report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=mod_compatibility.yml) | Report mapping failures or request support for a new content type |
+| [Support policy](../SUPPORT.md) | Guidance for authorized compatibility reports |
 
 ## Design principles
 
@@ -22,4 +22,4 @@ HFE is an independent editor for authorized local/offline HellForge sessions. Th
 - Clearly identify unsupported and unmapped content; no promise of universal compatibility.
 - Publish useful integration contracts, examples and test guidance separately from stable binaries.
 
-We welcome reports from mod authors, including cases where equipment has a custom icon, shares a donor's records, or registers after the editor initially loads. No private repository access is necessary. Do not include credentials, private files or raw unreviewed logs in a public issue.
+Authorized reports may cover including cases where equipment has a custom icon, shares a donor's records, or registers after the editor initially loads. No private repository access is necessary. Do not include credentials, private files or raw unreviewed logs in any public submission.

@@ -19,4 +19,4 @@ Author-declared defaults are never used to force a reset over another mod's chan
 
 The development UI identifies known external evidence and mismatched requests and includes a read-only conflict view. This first pass is limited to supported scalar fields. Compound fields, exact loader rank, multi-mod release behavior and Windows runtime tests remain outstanding.
 
-When reporting conflicts, provide versions, the affected registered item and field, expected behavior, observed live value and relevant loader order. Do not post unredacted logs. [Submit a compatibility report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=mod_compatibility.yml).
+When reporting conflicts, provide versions, the affected registered item and field, expected behavior, observed live value and relevant loader order. Do not post unredacted logs. See the [support policy](../SUPPORT.md).

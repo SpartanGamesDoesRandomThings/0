@@ -4,7 +4,7 @@
 
 ## Stable 0.9.2
 
-Download the named player ZIP and checksum file from the [v0.9.2 release](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
+Download the named player ZIP and checksum file from the [v0.9.2 release](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/tag/v0.9.2).
 
 | File | Expected size |
 | --- | ---: |
@@ -22,6 +22,6 @@ Open PowerShell in the folder containing the downloaded ZIP:
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\HellForge-Expansion-0.9.2.zip"
 ```
 
-Compare the resulting hash with the value above (case does not matter). If it differs, do not install the file. Download it again directly from the official HFE public release page. If the mismatch persists, report it through Issues.
+Compare the resulting hash with the value above (case does not matter). If it differs, do not install the file. Download it again directly from the official HFE public release page. If the mismatch persists, notify a maintainer through an authorized channel.
 
 A matching checksum verifies that the file matches the recorded release digest; it does not by itself prove that software is safe or compatible with every environment. Do not disable security protections to install software.

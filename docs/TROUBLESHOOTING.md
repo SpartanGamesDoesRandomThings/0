@@ -6,7 +6,7 @@ These steps are for authorized local/offline HellForge sessions only.
 
 ## Before reporting a problem
 
-1. Confirm the HFE version, HellForge SDK and local game build against the [release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
+1. Confirm the HFE version, HellForge SDK and local game build against the [release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/tag/v0.9.2).
 2. Confirm you installed the named player ZIP, not a GitHub source archive. [Verify the checksum](VERIFY_DOWNLOAD.md).
 3. Back up presets before changing the installation.
 4. If you use multiple editors or mods, test with only HFE enabled in a fresh local session. Record the result before restoring your usual configuration.
@@ -28,6 +28,6 @@ Disable HFE or reinstall the last compatible, trusted player ZIP. Keep your pres
 
 ## Send a useful report
 
-Open a [bug report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml). Include the exact tab, item and setting where applicable, versions, steps to reproduce, expected and actual behavior, and whether the issue occurs with other mods disabled. If available, use Settings > Export logs and review the exported file before sharing.
+For an authorized bug report, use a maintainer-approved channel. Include the exact tab, item and setting where applicable, versions, steps to reproduce, expected and actual behavior, and whether the issue occurs with other mods disabled. If available, use Settings > Export logs and review the exported file before sharing.
 
 Do not include credentials, personal paths, account information or unrelated logs. Do not report official live-game or online-service issues here.

@@ -1,7 +1,7 @@
 # HellForge Expansion 0.9.4 — Experimental Build
 
 > [!WARNING]
-> Developer playtesting is complete and the versioned 0.9.4 player ZIP has passed package verification. The GitHub prerelease asset is awaiting publication. This is not a stable release. The stable release remains [0.9.2](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2).
+> Developer playtesting is complete and the versioned 0.9.4 player ZIP has passed package verification. The GitHub prerelease asset is awaiting publication. This is not a stable release. The stable release remains [0.9.2](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/tag/v0.9.2).
 
 ## Interface overhaul
 
@@ -38,7 +38,7 @@ Compared with the public 0.9.3 experimental build, this candidate integrates 25 
 
 Compatibility: Windows x64 · HellForge SDK 17 · game build 25480438. For authorized local/offline sessions only.
 
-The developer has confirmed that playtesting is complete. Automated host tests, Windows compilation, Windows I/O smoke test, asset validation, ZIP integrity and SHA-256 verification passed. Specific prior gameplay issues should not be assumed resolved without explicit confirmation. Please report reproducible issues and relevant logs with personal information removed.
+The developer has confirmed that playtesting is complete. Automated host tests, Windows compilation, Windows I/O smoke test, asset validation, ZIP integrity and SHA-256 verification passed. Specific prior gameplay issues should not be assumed resolved without explicit confirmation. Submit reproducible issues only through maintainer-authorized channels, with personal information removed.
 
 Once the player ZIP is attached to a prerelease, install it through HellForge's Mods > Add mods menu without extracting it. Back up presets and retain the stable 0.9.2 package for rollback.
 

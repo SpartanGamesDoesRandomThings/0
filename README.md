@@ -65,8 +65,7 @@ HFE provides a dedicated F7 interface for customization in authorized local/offl
 | Download integrity | [Download verification](docs/VERIFY_DOWNLOAD.md) |
 | A problem with HFE | [Troubleshooting](docs/TROUBLESHOOTING.md) |
 | Common questions | [FAQ](docs/FAQ.md) |
-| Reporting a bug | [Bug report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=bug_report.yml) |
-| Suggesting an improvement | [Feature request](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=feature_request.yml) |
+| Reporting a problem | [Support policy](SUPPORT.md) |
 
 ## For mod developers
 
@@ -74,21 +73,17 @@ Building weapons, stratagems, backports or other HellForge content? HFE is devel
 
 **Developer preview — not included in stable 0.9.2.** Read the public integration contract, example metadata and current limitations. Feedback is welcome before the format is finalized.
 
-[Developer hub](docs/DEVELOPERS.md) · [Integration guide](docs/MOD_INTEGRATION.md) · [Metadata schema](developer/hfe-content.schema.json) · [Report a compatibility issue](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=mod_compatibility.yml)
+[Developer hub](docs/DEVELOPERS.md) · [Integration guide](docs/MOD_INTEGRATION.md) · [Metadata schema](developer/hfe-content.schema.json)
 
-## Community feedback
+## Community and repository access
 
-The public issue tracker contains support resources and reports. New submissions are subject to maintainer authorization and repository interaction settings; unsolicited external pull requests are not accepted.
-
-[Report a bug](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=feature_request.yml) · [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=community_question.yml) · [Share feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=community_feedback.yml)
-
-[Browse community submissions](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues) · [Community guide](docs/COMMUNITY.md)
+This repository is intended for public reading, research and official downloads. Official development, pull requests and issue submissions are reserved for authorized maintainers and collaborators. Public contributions are not solicited. For troubleshooting and authorized feedback guidance, see the [community guide](docs/COMMUNITY.md) and [support policy](SUPPORT.md).
 
 ## About this repository
 
 This is the official public home for HellForge Expansion, including approved releases, player support, developer documentation and the transition to public development. Reviewed source will be published incrementally. Stable player packages and clearly labeled experimental prereleases remain available here.
 
-Please read the [source and research policy](SOURCE-POLICY.md) before reusing HFE material. Research and personal modifications are welcome; third-party licenses and existing grants remain in force. Official development and pull requests are reserved for authorized collaborators. Public issue submissions are subject to the repository's moderation settings. Only maintainers can approve official branch changes and releases.
+Please read the [source and research policy](SOURCE-POLICY.md) before reusing HFE material. Research and personal modifications are welcome; third-party licenses and existing grants remain in force. Official development and pull requests are reserved for authorized collaborators. Public issue submissions are not solicited; repository settings determine technical access. Only maintainers can approve official branch changes and releases.
 
 HFE is an independent community project, inspired by [SHODAN Stat Editor](https://github.com/SHODAN-HORAI/SHODAN-Stat-Editor) and built for [HellForge](https://github.com/SkyeShade/HellForge). Thanks to their developers and the wider community. [Credits and acknowledgments](docs/CREDITS.md).
 

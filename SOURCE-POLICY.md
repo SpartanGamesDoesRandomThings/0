@@ -1,6 +1,6 @@
 # HellForge Expansion — source and research policy
 
-HellForge Expansion (HFE) welcomes technical research, interoperability work, bug reports, and suggestions. The official repository is maintained by the HFE maintainers. Public visibility does not grant write access to official branches.
+HellForge Expansion (HFE) welcomes technical research, and interoperability work. The official repository is maintained by the HFE maintainers. Public visibility does not grant write access to official branches.
 
 ## Original HFE material
 
@@ -18,7 +18,7 @@ See [credits and acknowledgments](docs/CREDITS.md) and the license notices accom
 
 ## Contributions and official builds
 
-Official development and pull requests are reserved for the owner and explicitly authorized collaborators. Unsolicited external pull requests are not accepted. Public access is for reading, research and approved downloads; community reports or suggestions are accepted only through channels and access settings authorized by the maintainers. Only authorized maintainers may approve official branch changes or publish official releases. GitHub's public viewing and forking functionality remains available under its Terms of Service. Third-party forks are not official builds.
+Official development and pull requests are reserved for the owner and explicitly authorized collaborators. Unsolicited external pull requests are not accepted. Public access is for reading, research and approved downloads; issue submissions and other contributions are reserved for authorized participants, and unsolicited submissions are not accepted. Only authorized maintainers may approve official branch changes or publish official releases. GitHub's public viewing and forking functionality remains available under its Terms of Service. Third-party forks are not official builds.
 
 ## Privacy and publication
 

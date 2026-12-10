@@ -72,6 +72,6 @@ If missing or invalid, HFE tries supported atlas art, donor art or a category ba
 6. Verify HFE edits affect only the intended records, and resetting releases the HFE layer without erasing your configuration. Check shared records and test with other editors installed.
 7. Restart if content is registered after the initial editor import; inventory refresh does not rebuild editable pages yet.
 
-Report the HFE version, HellForge version, game build, mod ID, exact registration identity, expected category and observed behavior via [the compatibility form](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=mod_compatibility.yml). Redact personal information before sharing diagnostics.
+Report the HFE version, HellForge version, game build, mod ID, exact registration identity, expected category and observed behavior through a maintainer-authorized channel. Redact personal information before sharing diagnostics.
 
 [Download/copy the example metadata](../developer/examples/hfe-content.json) · [Machine-readable draft schema](../developer/hfe-content.schema.json).

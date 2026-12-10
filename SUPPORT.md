@@ -1,21 +1,13 @@
 # HFE support
 
-[Home](README.md) · [Stable releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases)
+[Home](README.md) · [Official releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases)
 
 Start with the [installation guide](docs/INSTALLATION.md), [troubleshooting](docs/TROUBLESHOOTING.md) and [FAQ](docs/FAQ.md).
 
-## Get help
+## Support and feedback
 
-See the [community guide](docs/COMMUNITY.md) for categories, voting and report status.
+The official repository is intended for public reading and approved downloads. Issue submissions and pull requests are reserved for authorized participants. Do not open unsolicited issues or pull requests. See the [community access policy](docs/COMMUNITY.md).
 
-- [Report a bug](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) for a reproducible HFE problem.
-- [Request a feature](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) for an improvement or new idea.
-- [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_question.yml) about HFE usage.
-- [Share general feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_feedback.yml) about the player experience.
-- [Browse existing reports](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues) before opening a duplicate.
+For an authorized report, include HFE, HellForge and game build versions, steps to reproduce, and relevant enabled mods. Never publish credentials, personal data, local profile paths or unreviewed diagnostic logs. Report sensitive findings privately through a maintainer-approved channel, if available.
 
-Include HFE, HellForge and game build versions. If relevant, list other enabled mods, the exact affected area, and whether the problem persists with other mods disabled. Review all attachments before sharing.
-
-Report upstream platform problems to the relevant upstream project. Please keep discussions respectful, relevant and limited to authorized local/offline use. Never post credentials, personal data or unreviewed logs.
-
-This is a community project; response times and support for unlisted builds are not guaranteed.
+Support for unlisted builds and response times are not guaranteed. Use only authorized local/offline sessions.
