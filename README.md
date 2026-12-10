@@ -8,9 +8,9 @@
 
 Independent in-game customization for local/offline HellForge sessions.
 
-[![Download HFE 0.9.2](https://img.shields.io/badge/DOWNLOAD-HFE_0.9.2-C62828?style=for-the-badge&logo=github)](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/download/v0.9.2/HellForge-Expansion-0.9.2.zip)
+[![Download HFE 0.9.2](https://img.shields.io/badge/DOWNLOAD-HFE_0.9.2-C62828?style=for-the-badge&logo=github)](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/download/v0.9.2/HellForge-Expansion-0.9.2.zip)
 
-[All builds](#build-version-list) · [Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2) · [Installation](docs/INSTALLATION.md) · [Features](docs/FEATURES.md) · [Developers](docs/DEVELOPERS.md) · [Community](docs/COMMUNITY.md) · [Support](SUPPORT.md)
+[All builds](#build-version-list) · [Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/tag/v0.9.2) · [Installation](docs/INSTALLATION.md) · [Features](docs/FEATURES.md) · [Developers](docs/DEVELOPERS.md) · [Community](docs/COMMUNITY.md) · [Support](SUPPORT.md)
 
 </div>
 
@@ -23,8 +23,8 @@ All approved public player builds, stable and experimental, are listed here in d
 | Version | Channel | Availability | Player ZIP | Release notes |
 | :--- | :--- | :--- | :--- | :--- |
 | **0.9.4** | Experimental | Awaiting publication | Not yet available publicly | [0.9.4 notes](docs/EXPERIMENTAL-0.9.4.md) |
-| **0.9.3** | Experimental | Published | [Download ZIP](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/download/v0.9.3-experimental.1/HellForge-Expansion-0.9.3-experimental-bd45ef52d0c8.zip) | [Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.3-experimental.1) |
-| **0.9.2** | Stable — recommended | Published | [Download ZIP](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/download/v0.9.2/HellForge-Expansion-0.9.2.zip) | [Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases/tag/v0.9.2) |
+| **0.9.3** | Experimental | Published | [Download ZIP](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/download/v0.9.3-experimental.1/HellForge-Expansion-0.9.3-experimental-bd45ef52d0c8.zip) | [Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/tag/v0.9.3-experimental.1) |
+| **0.9.2** | Stable — recommended | Published | [Download ZIP](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/download/v0.9.2/HellForge-Expansion-0.9.2.zip) | [Release notes](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases/tag/v0.9.2) |
 
 **Latest stable: 0.9.2.** Windows x64 · HellForge SDK 17 · supported game build 25480438. The original owner-tested package (6.71 MB) is published unchanged; automated host tests passed. Not every in-game configuration has been tested.
 
@@ -32,7 +32,7 @@ All approved public player builds, stable and experimental, are listed here in d
 
 Experimental builds can contain bugs or incomplete features. Keep the stable ZIP and back up your presets before switching. Download the attached player ZIP, not GitHub's automatically generated source archives.
 
-[All published releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/releases) · [Verify your download](docs/VERIFY_DOWNLOAD.md) · [Changelog](CHANGELOG.md)
+[All published releases](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/releases) · [Verify your download](docs/VERIFY_DOWNLOAD.md) · [Changelog](CHANGELOG.md)
 
 ## What is HFE?
 
@@ -65,8 +65,8 @@ HFE provides a dedicated F7 interface for customization in authorized local/offl
 | Download integrity | [Download verification](docs/VERIFY_DOWNLOAD.md) |
 | A problem with HFE | [Troubleshooting](docs/TROUBLESHOOTING.md) |
 | Common questions | [FAQ](docs/FAQ.md) |
-| Reporting a bug | [Bug report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) |
-| Suggesting an improvement | [Feature request](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) |
+| Reporting a bug | [Bug report](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=bug_report.yml) |
+| Suggesting an improvement | [Feature request](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=feature_request.yml) |
 
 ## For mod developers
 
@@ -74,21 +74,21 @@ Building weapons, stratagems, backports or other HellForge content? HFE is devel
 
 **Developer preview — not included in stable 0.9.2.** Read the public integration contract, example metadata and current limitations. Feedback is welcome before the format is finalized.
 
-[Developer hub](docs/DEVELOPERS.md) · [Integration guide](docs/MOD_INTEGRATION.md) · [Metadata schema](developer/hfe-content.schema.json) · [Report a compatibility issue](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=mod_compatibility.yml)
+[Developer hub](docs/DEVELOPERS.md) · [Integration guide](docs/MOD_INTEGRATION.md) · [Metadata schema](developer/hfe-content.schema.json) · [Report a compatibility issue](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=mod_compatibility.yml)
 
 ## Community feedback
 
-Help shape future HFE updates. Report reproducible problems, suggest improvements, ask questions, or share general feedback through our public issue tracker.
+The public issue tracker contains support resources and reports. New submissions are subject to maintainer authorization and repository interaction settings; unsolicited external pull requests are not accepted.
 
-[Report a bug](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=feature_request.yml) · [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_question.yml) · [Share feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues/new?template=community_feedback.yml)
+[Report a bug](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=feature_request.yml) · [Ask a question](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=community_question.yml) · [Share feedback](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues/new?template=community_feedback.yml)
 
-[Browse community submissions](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion-Public-Releases/issues) · [Community guide](docs/COMMUNITY.md)
+[Browse community submissions](https://github.com/SpartanGamesDoesRandomThings/Hellforge-Expansion/issues) · [Community guide](docs/COMMUNITY.md)
 
 ## About this repository
 
 This is the official public home for HellForge Expansion, including approved releases, player support, developer documentation and the transition to public development. Reviewed source will be published incrementally. Stable player packages and clearly labeled experimental prereleases remain available here.
 
-Please read the [source and research policy](SOURCE-POLICY.md) before reusing HFE material. Research, personal modifications and suggestions are welcome; third-party licenses and existing grants remain in force. Only maintainers can approve changes to official branches and releases.
+Please read the [source and research policy](SOURCE-POLICY.md) before reusing HFE material. Research and personal modifications are welcome; third-party licenses and existing grants remain in force. Official development and pull requests are reserved for authorized collaborators. Public issue submissions are subject to the repository's moderation settings. Only maintainers can approve official branch changes and releases.
 
 HFE is an independent community project, inspired by [SHODAN Stat Editor](https://github.com/SHODAN-HORAI/SHODAN-Stat-Editor) and built for [HellForge](https://github.com/SkyeShade/HellForge). Thanks to their developers and the wider community. [Credits and acknowledgments](docs/CREDITS.md).
 
