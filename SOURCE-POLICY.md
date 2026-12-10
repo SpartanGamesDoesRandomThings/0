@@ -18,7 +18,7 @@ See [credits and acknowledgments](docs/CREDITS.md) and the license notices accom
 
 ## Contributions and official builds
 
-Anyone may submit research findings, issues or suggested changes for maintainer review. Only authorized maintainers can approve changes to official branches or publish official releases. GitHub's public viewing and forking functionality remains available under its Terms of Service. Third-party forks are not official builds.
+Official development and pull requests are reserved for the owner and explicitly authorized collaborators. Unsolicited external pull requests are not accepted. Public access is for reading, research and approved downloads; community reports or suggestions are accepted only through channels and access settings authorized by the maintainers. Only authorized maintainers may approve official branch changes or publish official releases. GitHub's public viewing and forking functionality remains available under its Terms of Service. Third-party forks are not official builds.
 
 ## Privacy and publication
 
